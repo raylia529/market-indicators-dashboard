@@ -1,29 +1,29 @@
 {
-  "observation_date": "2026-12-04",
+  "observation_date": "2026-12-07",
   "next_boj_meeting_date": "2026-12-18",
   "contract_name": "FUT_TOA3M_270316",
   "contract_month": "202612",
   "contract_reference_start": "2026-12-16",
   "contract_reference_end": "2027-03-16",
-  "settlement_price": 98.535,
-  "contract_implied_tona": 1.465,
+  "settlement_price": 98.5225,
+  "contract_implied_tona": 1.4775,
   "current_policy_rate": 1.25,
   "current_policy_rate_date": "2026-12-01",
   "current_overnight_rate": 1.227,
-  "current_overnight_rate_date": "2026-12-02",
+  "current_overnight_rate_date": "2026-12-03",
   "policy_tona_basis": 0.023,
   "pre_meeting_days": 2,
   "post_meeting_days": 89,
-  "implied_post_meeting_tona": 1.4703,
-  "raw_implied_policy_rate": 1.4933,
+  "implied_post_meeting_tona": 1.4831,
+  "raw_implied_policy_rate": 1.5061,
   "policy_rate_increment": 0.25,
   "implied_policy_rate": 1.5,
   "future_curve": [
     {
       "meeting_date": "2026-12-18",
       "contract_month": "202612",
-      "settlement_price": 98.535,
-      "raw_implied_policy_rate": 1.4933,
+      "settlement_price": 98.5225,
+      "raw_implied_policy_rate": 1.5061,
       "implied_policy_rate": 1.5
     },
     {
@@ -36,22 +36,22 @@
     {
       "meeting_date": "2027-06-11",
       "contract_month": "202706",
-      "settlement_price": 98.2,
-      "raw_implied_policy_rate": 1.823,
+      "settlement_price": 98.22,
+      "raw_implied_policy_rate": 1.803,
       "implied_policy_rate": 1.75
     },
     {
       "meeting_date": "2027-09-22",
       "contract_month": "202709",
-      "settlement_price": 98.1375,
-      "raw_implied_policy_rate": 1.8968,
+      "settlement_price": 98.1575,
+      "raw_implied_policy_rate": 1.8751,
       "implied_policy_rate": 2
     },
     {
       "meeting_date": "2027-12-17",
       "contract_month": "202712",
-      "settlement_price": 98.105,
-      "raw_implied_policy_rate": 1.9162,
+      "settlement_price": 98.0975,
+      "raw_implied_policy_rate": 1.9238,
       "implied_policy_rate": 2
     }
   ],
