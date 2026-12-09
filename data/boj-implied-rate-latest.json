@@ -1,57 +1,57 @@
 {
-  "observation_date": "2026-12-08",
+  "observation_date": "2026-12-09",
   "next_boj_meeting_date": "2026-12-18",
   "contract_name": "FUT_TOA3M_270316",
   "contract_month": "202612",
   "contract_reference_start": "2026-12-16",
   "contract_reference_end": "2027-03-16",
-  "settlement_price": 98.5275,
-  "contract_implied_tona": 1.4725,
+  "settlement_price": 98.53,
+  "contract_implied_tona": 1.47,
   "current_policy_rate": 1.25,
   "current_policy_rate_date": "2026-12-01",
   "current_overnight_rate": 1.227,
-  "current_overnight_rate_date": "2026-12-04",
+  "current_overnight_rate_date": "2026-12-07",
   "policy_tona_basis": 0.023,
   "pre_meeting_days": 2,
   "post_meeting_days": 89,
-  "implied_post_meeting_tona": 1.478,
-  "raw_implied_policy_rate": 1.501,
+  "implied_post_meeting_tona": 1.4755,
+  "raw_implied_policy_rate": 1.4985,
   "policy_rate_increment": 0.25,
   "implied_policy_rate": 1.5,
   "future_curve": [
     {
       "meeting_date": "2026-12-18",
       "contract_month": "202612",
-      "settlement_price": 98.5275,
-      "raw_implied_policy_rate": 1.501,
+      "settlement_price": 98.53,
+      "raw_implied_policy_rate": 1.4985,
       "implied_policy_rate": 1.5
     },
     {
       "meeting_date": "2027-03-18",
       "contract_month": "202703",
-      "settlement_price": 98.345,
-      "raw_implied_policy_rate": 1.68,
+      "settlement_price": 98.35,
+      "raw_implied_policy_rate": 1.6749,
       "implied_policy_rate": 1.75
     },
     {
       "meeting_date": "2027-06-11",
       "contract_month": "202706",
-      "settlement_price": 98.225,
-      "raw_implied_policy_rate": 1.798,
+      "settlement_price": 98.24,
+      "raw_implied_policy_rate": 1.783,
       "implied_policy_rate": 1.75
     },
     {
       "meeting_date": "2027-09-22",
       "contract_month": "202709",
-      "settlement_price": 98.1675,
-      "raw_implied_policy_rate": 1.8643,
+      "settlement_price": 98.1925,
+      "raw_implied_policy_rate": 1.8372,
       "implied_policy_rate": 1.75
     },
     {
       "meeting_date": "2027-12-17",
       "contract_month": "202712",
-      "settlement_price": 98.1175,
-      "raw_implied_policy_rate": 1.909,
+      "settlement_price": 98.1425,
+      "raw_implied_policy_rate": 1.8834,
       "implied_policy_rate": 2
     }
   ],
