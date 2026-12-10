@@ -10,66 +10,66 @@
     "2027-11-17"
   ],
   "previous_meeting_date": "2026-12-09",
-  "observation_date": "2026-12-09",
-  "expected_target_upper_rate": 4.4365,
-  "expected_target_midpoint_rate": 4.3115,
+  "observation_date": "2026-12-10",
+  "expected_target_upper_rate": 4.4423,
+  "expected_target_midpoint_rate": 4.3172,
   "probability_sum": 1,
   "probabilities": [
     {
       "target_range": "4.00-4.25",
-      "probability": 0.254
+      "probability": 0.231
     },
     {
       "target_range": "4.25-4.50",
-      "probability": 0.746
+      "probability": 0.769
     }
   ],
   "future_curve": [
     {
       "meeting_date": "2027-01-27",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.4365,
-      "expected_target_midpoint_rate": 4.3115
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.4423,
+      "expected_target_midpoint_rate": 4.3172
     },
     {
       "meeting_date": "2027-03-17",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.6185,
-      "expected_target_midpoint_rate": 4.4935
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.5891,
+      "expected_target_midpoint_rate": 4.4641
     },
     {
       "meeting_date": "2027-04-28",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.7043,
-      "expected_target_midpoint_rate": 4.5793
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.6773,
+      "expected_target_midpoint_rate": 4.5523
     },
     {
       "meeting_date": "2027-06-09",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.8,
-      "expected_target_midpoint_rate": 4.675
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.768,
+      "expected_target_midpoint_rate": 4.643
     },
     {
       "meeting_date": "2027-07-28",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.8169,
-      "expected_target_midpoint_rate": 4.6919
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.842,
+      "expected_target_midpoint_rate": 4.717
     },
     {
       "meeting_date": "2027-09-15",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.8315,
-      "expected_target_midpoint_rate": 4.7065
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.7698,
+      "expected_target_midpoint_rate": 4.6447
     },
     {
       "meeting_date": "2027-11-17",
-      "observation_date": "2026-12-09",
-      "expected_target_upper_rate": 4.7283,
-      "expected_target_midpoint_rate": 4.6033
+      "observation_date": "2026-12-10",
+      "expected_target_upper_rate": 4.7983,
+      "expected_target_midpoint_rate": 4.6733
     }
   ],
   "source_name": "CME FedWatch",
   "source_url": "https://www.cmegroup.com/fedwatch",
   "method": "Probability-weighted target-range upper limit",
-  "source_checked_at": "2026-12-09T23:15:53.475Z"
+  "source_checked_at": "2026-12-10T23:17:00.566Z"
 }
