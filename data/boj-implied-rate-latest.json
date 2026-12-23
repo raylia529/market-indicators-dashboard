@@ -1,51 +1,51 @@
 {
-  "observation_date": "2026-12-22",
+  "observation_date": "2026-12-23",
   "next_boj_meeting_date": "2027-03-18",
   "contract_name": "FUT_TOA3M_270615",
   "contract_month": "202703",
   "contract_reference_start": "2027-03-17",
   "contract_reference_end": "2027-06-15",
-  "settlement_price": 98.315,
-  "contract_implied_tona": 1.685,
+  "settlement_price": 98.32,
+  "contract_implied_tona": 1.68,
   "current_policy_rate": 1.25,
   "current_policy_rate_date": "2026-12-15",
-  "current_overnight_rate": 1.227,
-  "current_overnight_rate_date": "2026-12-18",
-  "policy_tona_basis": 0.023,
+  "current_overnight_rate": 1.477,
+  "current_overnight_rate_date": "2026-12-21",
+  "policy_tona_basis": -0.227,
   "pre_meeting_days": 1,
   "post_meeting_days": 90,
-  "implied_post_meeting_tona": 1.6901,
-  "raw_implied_policy_rate": 1.7131,
+  "implied_post_meeting_tona": 1.6823,
+  "raw_implied_policy_rate": 1.4553,
   "policy_rate_increment": 0.25,
-  "implied_policy_rate": 1.75,
+  "implied_policy_rate": 1.5,
   "future_curve": [
     {
       "meeting_date": "2027-03-18",
       "contract_month": "202703",
-      "settlement_price": 98.315,
-      "raw_implied_policy_rate": 1.7131,
-      "implied_policy_rate": 1.75
+      "settlement_price": 98.32,
+      "raw_implied_policy_rate": 1.4553,
+      "implied_policy_rate": 1.5
     },
     {
       "meeting_date": "2027-06-11",
       "contract_month": "202706",
-      "settlement_price": 98.185,
-      "raw_implied_policy_rate": 1.838,
-      "implied_policy_rate": 1.75
+      "settlement_price": 98.1775,
+      "raw_implied_policy_rate": 1.5955,
+      "implied_policy_rate": 1.5
     },
     {
       "meeting_date": "2027-09-22",
       "contract_month": "202709",
-      "settlement_price": 98.1175,
-      "raw_implied_policy_rate": 1.9185,
-      "implied_policy_rate": 2
+      "settlement_price": 98.105,
+      "raw_implied_policy_rate": 1.682,
+      "implied_policy_rate": 1.75
     },
     {
       "meeting_date": "2027-12-17",
       "contract_month": "202712",
-      "settlement_price": 98.08,
-      "raw_implied_policy_rate": 1.9417,
-      "implied_policy_rate": 2
+      "settlement_price": 98.0775,
+      "raw_implied_policy_rate": 1.6943,
+      "implied_policy_rate": 1.75
     }
   ],
   "historical_backfill_source": "TFX official daily statistics",
